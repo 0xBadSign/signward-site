@@ -1,5 +1,5 @@
 ---
-title: "EIP-7702 delegation phishing: when a signature hands over your account"
+title: "EIP-7702 delegation phishing: one signature, whole account"
 description: "A malicious EIP-7702 authorization lets someone else's contract code run as your wallet address, so one signature can enable batched, repeatable drains."
 pubDate: 2026-12-02
 category: explainer
